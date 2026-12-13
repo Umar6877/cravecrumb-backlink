@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CraveCrumb Recipe Finder: healthy, high-protein and low-carb recipes</title>
+<meta name="description" content="Search healthy recipes from CraveCrumb: high-protein, low-carb, anti-inflammatory and Mediterranean dinners, breakfasts and snacks.">
+<meta name="robots" content="index, follow">
+<meta property="og:site_name" content="CraveCrumb Recipe Finder">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CraveCrumb Recipe Finder: healthy, high-protein and low-carb recipes">
+<meta property="og:description" content="Search healthy recipes from CraveCrumb: high-protein, low-carb, anti-inflammatory and Mediterranean dinners, breakfasts and snacks.">
+<meta property="og:image" content="https://www.cravecrumb.blog/opengraph-image.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://www.cravecrumb.blog">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><div class="wrap">An independent guide to recipes published by <a href="https://www.cravecrumb.blog/">CraveCrumb</a>.</div></div>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img class="logo" src="favicon.svg" width="32" height="32" alt=""><span class="brand-text"><span class="brand-name">Recipe Finder</span><span class="brand-sub">for CraveCrumb</span></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="recipes.html">All recipes</a>
+      <details class="menu"><summary>Categories</summary><ul id="cat-menu"></ul></details>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Find a healthy recipe that fits tonight</h1>
+      <p class="lead">Browse <span data-count>74</span> recipes from CraveCrumb by protein, carbs or cuisine. Open any one here for a quick look, then read the full method on CraveCrumb.</p>
+      <form class="hero-search" action="recipes.html" method="get" role="search">
+        <label for="hq">Search recipes</label>
+        <div class="field"><input id="hq" name="q" type="search" placeholder="Try salmon, turmeric or zucchini" autocomplete="off"><button type="submit">Search</button></div>
+      </form>
+      <ul class="quick" aria-label="Popular categories">
+        <li><a href="category.html?c=high-protein">High-protein recipes</a></li>
+        <li><a href="category.html?c=low-carb">Low-carb recipes</a></li>
+        <li><a href="category.html?c=anti-inflammatory">Anti-inflammatory recipes</a></li>
+        <li><a href="category.html?c=mediterranean">Mediterranean recipes</a></li>
+      </ul>
+    </div>
+    <div class="plates" id="plates"></div>
+  </div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="section-head"><h2>Browse by category</h2><p>A recipe can sit in more than one.</p></div>
+  <ul class="tiles" id="tiles"></ul>
+</div></section>
+<section class="section tint"><div class="wrap">
+  <div class="section-head"><h2>Popular on CraveCrumb</h2><p>The six recipes CraveCrumb lists as its most popular. <a href="https://www.cravecrumb.blog/blog">Browse the full CraveCrumb recipe index</a>.</p></div>
+  <ul class="grid" id="featured"></ul>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="section-head"><h2>Latest recipes</h2><p>Newest first, by the date CraveCrumb published them. <a href="recipes.html">Search all recipes</a>.</p></div>
+  <ul class="grid" id="latest"></ul>
+</div></section>
+<section class="section tint"><div class="wrap narrow">
+  <h2>Where these recipes come from</h2>
+  <p>Every recipe on this site was written and photographed by <a href="https://www.cravecrumb.blog/">CraveCrumb</a>, a food blog about anti-inflammatory, low-carb and high-protein cooking. This site only helps you find them. The ingredient lists, steps and tips live on CraveCrumb, and each page here links straight to them.</p>
+  <p><a class="button" href="https://www.cravecrumb.blog/">Visit CraveCrumb</a> <a class="button ghost" href="about.html">About this resource</a></p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <p class="foot-title">About this site</p>
+      <p>CraveCrumb Recipe Finder is an independent discovery resource. It is not the CraveCrumb website. Every recipe here was published first by <a href="https://www.cravecrumb.blog/">CraveCrumb</a>, which owns the recipes, photos and names.</p>
+      <p><a href="about.html">About this resource</a> and <a href="contact.html">how to get in touch</a>.</p>
+    </div>
+    <div><p class="foot-title">Categories</p><ul id="foot-cats"></ul></div>
+    <div>
+      <p class="foot-title">On CraveCrumb</p>
+      <ul>
+        <li><a href="https://www.cravecrumb.blog/">CraveCrumb home page</a></li>
+        <li><a href="https://www.cravecrumb.blog/blog">All CraveCrumb recipes</a></li>
+        <li><a href="https://www.cravecrumb.blog/about">About CraveCrumb</a></li>
+        <li><a href="https://www.cravecrumb.blog/contact">Contact CraveCrumb</a></li>
+        <li><a href="https://www.cravecrumb.blog/privacy-policy">CraveCrumb privacy policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fine"><p>Nutrition information, where shown, is estimated by CraveCrumb and is not medical advice. Check the original recipe for current details.</p></div>
+</footer>
+<script src="data/recipes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

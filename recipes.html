@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All recipes | CraveCrumb Recipe Finder</title>
+<meta name="description" content="Search CraveCrumb recipes by name, ingredient, category or dietary label, and sort by newest, recently updated or A to Z.">
+<meta name="robots" content="index, follow">
+<meta property="og:site_name" content="CraveCrumb Recipe Finder">
+<meta property="og:type" content="website">
+<meta property="og:title" content="All recipes | CraveCrumb Recipe Finder">
+<meta property="og:description" content="Search CraveCrumb recipes by name, ingredient, category or dietary label, and sort by newest, recently updated or A to Z.">
+<meta property="og:image" content="https://www.cravecrumb.blog/opengraph-image.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://www.cravecrumb.blog">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="recipes">
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><div class="wrap">An independent guide to recipes published by <a href="https://www.cravecrumb.blog/">CraveCrumb</a>.</div></div>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img class="logo" src="favicon.svg" width="32" height="32" alt=""><span class="brand-text"><span class="brand-name">Recipe Finder</span><span class="brand-sub">for CraveCrumb</span></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="recipes.html">All recipes</a>
+      <details class="menu"><summary>Categories</summary><ul id="cat-menu"></ul></details>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-top">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">All recipes</li></ol></nav>
+  <h1>All recipes</h1>
+  <p class="lead"><span data-count>74</span> recipes from CraveCrumb. Search by name, ingredient, category or dietary label.</p>
+  <form class="filters" id="filters" role="search">
+    <div class="f-search"><label for="q">Search</label><input type="search" id="q" name="q" placeholder="Name, ingredient or diet" autocomplete="off"></div>
+    <div><label for="cat">Category</label><select id="cat" name="cat"></select></div>
+    <div><label for="diet">Dietary label</label><select id="diet" name="diet"></select></div>
+    <div><label for="sort">Sort by</label><select id="sort" name="sort"><option value="newest">Newest first</option><option value="updated">Recently updated</option><option value="az">Title A to Z</option></select></div>
+    <div class="f-actions"><button type="submit">Search</button><button type="button" id="clear" class="ghost" hidden>Clear filters</button></div>
+  </form>
+  <p id="count" class="count" role="status" aria-live="polite"></p>
+  <p class="hint">Dietary labels appear only where CraveCrumb uses the term. Ingredient search covers titles, descriptions and the recipes with ingredient lists.</p>
+</div>
+<div class="wrap">
+  <ul class="grid" id="results"></ul>
+  <p id="empty" class="empty" hidden>No recipes match those filters. Clear them, or try a broader word such as chicken, egg or soup.</p>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <p class="foot-title">About this site</p>
+      <p>CraveCrumb Recipe Finder is an independent discovery resource. It is not the CraveCrumb website. Every recipe here was published first by <a href="https://www.cravecrumb.blog/">CraveCrumb</a>, which owns the recipes, photos and names.</p>
+      <p><a href="about.html">About this resource</a> and <a href="contact.html">how to get in touch</a>.</p>
+    </div>
+    <div><p class="foot-title">Categories</p><ul id="foot-cats"></ul></div>
+    <div>
+      <p class="foot-title">On CraveCrumb</p>
+      <ul>
+        <li><a href="https://www.cravecrumb.blog/">CraveCrumb home page</a></li>
+        <li><a href="https://www.cravecrumb.blog/blog">All CraveCrumb recipes</a></li>
+        <li><a href="https://www.cravecrumb.blog/about">About CraveCrumb</a></li>
+        <li><a href="https://www.cravecrumb.blog/contact">Contact CraveCrumb</a></li>
+        <li><a href="https://www.cravecrumb.blog/privacy-policy">CraveCrumb privacy policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fine"><p>Nutrition information, where shown, is estimated by CraveCrumb and is not medical advice. Check the original recipe for current details.</p></div>
+</footer>
+<script src="data/recipes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
